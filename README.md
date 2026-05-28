@@ -1,2 +1,2 @@
-# Dungeon-Srpites-Game
-This is a radomly dungeon generator game =
+# Generic-Dungeon-Game
+This is a dungeon game
